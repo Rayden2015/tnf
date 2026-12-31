@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thank you, Showboy - from TheresaNaomi Foundation</title>
+<meta property="og:title" content="Thank you, Showboy">
+<meta property="og:description" content="A sealed envelope from TheresaNaomi Foundation, with your name on it.">
+<meta property="og:image" content="https://rayden2015.github.io/tnf/Showboy-.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="600">
+<meta property="og:url" content="https://rayden2015.github.io/tnf/Showboy-"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex">
+<style>body{margin:0;background:#2b1a12;color:#fff;font-family:system-ui,sans-serif;text-align:center}img{width:100%;max-width:420px;display:block;margin:0 auto}p{max-width:420px;margin:14px auto;padding:0 16px;font-size:17px;line-height:1.4}.ic{display:flex;gap:28px;justify-content:center;margin:6px 0 4px}.ic a,.ic button{background:none;border:0;padding:8px;color:#fff;cursor:pointer;display:inline-flex}.ic svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}#t{min-height:20px;font-size:14px;color:#f2d27a;margin-bottom:10px}.j{color:#f2d27a;font-size:15px}</style></head>
+<body><img src="Showboy-.gif" alt="Envelope opening: Thank you, Showboy">
+<p>Your gift put books and exam kits in children&#x27;s hands in 2026. Save us a seat beside you in 2027.</p>
+<div class="ic"><a href="Showboy-.gif" download="TNF-thank-you-Showboy-.gif" aria-label="Download"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg></a><button id="sh" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M12 15V3m0 0L7 8m5-5l5 5M5 13v6a2 2 0 002 2h10a2 2 0 002-2v-6"/></svg></button><button id="cp" aria-label="Copy caption"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 012-2h9"/></svg></button></div><div id="t"></div><p><a class="j" href="https://whatsapp.com/channel/0029VbBQP3YFCCoLrPpWwk0B">Join us in 2027</a></p>
+<script>
+const CAP="My name came out of an envelope from @theresanaomifoundation. My gift became books and exam kits for children in 2026. 2027, I'm in again. Join me? #TheresaNaomiFoundation theresanaomi.foundation",GIF="Showboy-.gif",URL_="https://rayden2015.github.io/tnf/Showboy-";const t=document.getElementById('t');
+async function copy(){try{await navigator.clipboard.writeText(CAP);t.textContent='Caption copied. Paste it when you post.';}catch(e){t.textContent=CAP;}}
+document.getElementById('cp').onclick=copy;
+document.getElementById('sh').onclick=async()=>{await copy();try{const b=await (await fetch(GIF)).blob();const f=new File([b],'TNF-thank-you.gif',{type:'image/gif'});
+if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],text:CAP});return;}
+if(navigator.share){await navigator.share({text:CAP,url:URL_});return;}}catch(e){if(e.name==='AbortError')return;}
+t.textContent='Caption copied. Download the GIF, then paste the caption when you post.';};
+</script></body></html>
